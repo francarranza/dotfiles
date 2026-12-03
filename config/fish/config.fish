@@ -4,6 +4,7 @@ thefuck --alias | source
 set -x PATH $PATH /usr/local/bin/python3
 
 alias getLastCommitId 'git rev-parse HEAD | tr -d "\n" | pbcopy; echo "Last commit ID copied to the clipboard"'
+alias lg='lazygit'
 
 export JAVA_HOME=$(/usr/libexec/java_home -v19)
 export PATH="$JAVA_HOME/bin:$PATH"
@@ -26,3 +27,9 @@ if not string match -q -- $PNPM_HOME $PATH
     set -gx PATH "$PNPM_HOME" $PATH
 end
 # pnpm end
+
+function copysha
+    git rev-parse HEAD | pbcopy
+end
+
+set -gx PATH /usr/local/bin $PATH

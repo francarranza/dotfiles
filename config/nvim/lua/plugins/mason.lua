@@ -18,6 +18,8 @@ return {
       -- DAP
       "java-debug-adapter",
       "java-test",
+      "debugpy",
+      "js-debug-adapter",
     },
   },
 }

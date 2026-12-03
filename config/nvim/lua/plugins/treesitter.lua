@@ -15,7 +15,6 @@ return {
       "hcl",
       "java",
       "rust",
-      "ron",
     },
   },
 }

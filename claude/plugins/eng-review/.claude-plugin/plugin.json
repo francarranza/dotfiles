@@ -1,0 +1,8 @@
+{
+  "name": "eng-review",
+  "version": "1.0.0",
+  "description": "Engineering PR review skill for the doola backend stack (Java, Spring Boot, DDD, MySQL, ActiveMQ).",
+  "author": {
+    "name": "Francisco Carranza"
+  }
+}
