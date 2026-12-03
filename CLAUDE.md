@@ -11,6 +11,9 @@ Dotfiles repo for system configuration using home-manager (Nix) and Neovim (Lazy
 - `config/nvim/` — Neovim configuration using LazyVim framework
 - `config/nix/home-manager/` — System setup via home-manager
 - `config/fish/` — Fish shell configuration
+- `config/{git,kitty,htop,herdr-app}/`, `home/` — configs de la Mac (`home/` va directo en `~`, como `~/.gitconfig`)
+- `config/omarchy/`, `config/hypr/` — configs de la Omarchy (Linux), sólo de referencia: `install.sh` no las instala
+- `install.sh` — instala en la Mac: symlinks para lo que se edita a mano, copias para lo que reescribe la app (herdr, htop). `./install.sh --pull` las trae de vuelta al repo. Al sumar una config, agregarla a `LINKS` o `COPIES`
 
 ## Neovim Configuration
 
